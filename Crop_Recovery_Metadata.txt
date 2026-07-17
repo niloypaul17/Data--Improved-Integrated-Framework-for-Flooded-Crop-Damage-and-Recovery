@@ -1,0 +1,19 @@
+CROP RECOVERY CLASSES IN TRAINING/VALIDATION SAMPLES
+S_N	Class			id_2
+1	“recovered” 		1
+2	“Unrecovered I”		2
+3	“Unrecovered II” 	3
+
+
+BANDS IN THE IMAGE USED FOR CROP RECOVERY CLASSIFICATION 
+Raster_Band		Sentinel-2_Band_Eqivalent
+b1				B5
+b2				B8
+b3				B11
+b4				B12
+b5				NDVI
+b6				EVI
+b7				B4
+b8				B3
+b9				B2
+b1_1				flood_freq

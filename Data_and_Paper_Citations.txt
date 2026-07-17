@@ -1,0 +1,7 @@
+Paper Title: Improved Integrated Framework for Flooded Crop Damage and Recovery Assessment: A Multi-Source Earth Observation and Participatory Mapping in Hadejia, Nigeria
+
+
+Paper Citation: Lateef, L. O., Costa, H., & Cabral, P. (2025). Improved integrated framework for flooded crop damage and recovery assessment: A multi-source earth observation and participatory mapping in Hadejia, Nigeria. Journal of Environmental Management, 384, 125542. https://doi.org/10.1016/j.jenvman.2025.125542
+
+
+Dataset Citation: Lateef, L. O., Costa, H., & Cabral, P. (2025). HAD-FCDR25: Multi-Source Flood, Crop Damage, and Recovery Dataset for Hadejia, Nigeria [Data set]. Zenodo. https://doi.org/10.5281/zenodo.15204588

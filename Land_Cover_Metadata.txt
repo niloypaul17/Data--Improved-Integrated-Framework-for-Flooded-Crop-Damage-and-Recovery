@@ -1,0 +1,26 @@
+LAND COVER CLASSES
+
+S_N	Class			ID2
+1	Bare soil		1
+2	Built-up		2
+3	Cultivated land		3
+4	Fallow land		4
+5	Tree & Grass		5	
+6	Water & Wetland		6
+		
+
+
+LAND COVER NOMENCLATURES
+
+S/N	Land_cover		Description
+1	Bare soil		Barren land without buildings or vegetation.
+2	Built-up		Buildings, human settlements, and roads.
+3	Cultivated land 	Agricultural land that is cultivated.
+4	Fallow land		Agricultural land that is not cultivated at that moment.
+5	Tree & Grass		Trees, shrubs, and grasslands.
+6	Water & Wetland		Rivers, streams, ponds, and wetlands.
+
+
+
+COLUMNS USED FOR LAND COVER CLASSIFICATION [IN THE TRAINING/VALIDATION SEGMENTS SHAPEFILES]
+['varB7','mean_1','stdev_1','mean_2','stdev_2','mean_3','stdev_3','mean_4','stdev_4','mean_5','stdev_5','mean_6','stdev_6','mean_7','stdev_7','mean_8','stdev_8','mean_9','stdev_9','mean_10','stdev_10','stdev_16','stdev_17']
